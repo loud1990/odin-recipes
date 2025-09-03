@@ -1,0 +1,37 @@
+.title {
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+body {
+  background-color: lightblue; /* or use any color name, hex, rgb, etc. */
+}
+
+li {
+    color: green;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: left;
+}
+
+/* Base link color (overrides default blue) */
+a:link {
+  color: #007bff;  /* e.g., #007bff for a blue shade, or #ff6b35 for orange */
+  text-decoration: none;  /* Optional: Remove underline if desired */
+}
+
+/* Visited link color (e.g., slightly darker/muted) */
+a:visited {
+  color: #0056b3;  /* e.g., #0056b3 */
+}
+
+/* Hover state (optional for interactivity) */
+a:hover {
+  color: #1cd2ed;  /* e.g., #0056b3 or a brighter shade */
+  text-decoration: underline;  /* Re-add underline on hover if removed for better UX */
+}
+
+/* Active/clicked state (temporary styling while clicked) */
+a:active {
+  color: #ff4500;  /* e.g., #ff4500 */
+}
